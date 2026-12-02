@@ -1,0 +1,42 @@
+Primeiro dia de laboratorio Linux via SSH
+cat << 'EOF' > ~/estudos/linux/anotacoes.txt
+=========================================================
+GUIA DE COMANDOS LINUX E INFRAESTRUTURA - ANDERSON
+=========================================================
+
+[1] SISTEMA E MONITORAMENTO (Saúde do Servidor)
+- free -h          : Mostra uso de memoria RAM em formato legivel
+- df -h            : Mostra espaco livre e ocupado nos discos
+- uptime -p        : Mostra ha quanto tempo o servidor esta ligado
+- htop             : Monitor de processos e CPU em tempo real (tecla 'q' sai)
+- date             : Exibe data e hora atuais do sistema
+- sudo poweroff    : Desliga o servidor com seguranca
+
+[2] ARQUIVOS, PASTAS E PERMISSOES
+- pwd              : Mostra o caminho da pasta atual
+- ls -la           : Lista todos os arquivos (incluindo ocultos) e permissoes
+- cd <pasta>       : Entra em uma pasta (cd .. volta um nivel)
+- mkdir -p <pasta> : Cria pastas e subpastas
+- touch <arquivo>  : Cria um arquivo vazio
+- cat <arquivo>    : Exibe o conteudo de um arquivo na tela
+- nano <arquivo>   : Abre o editor de texto (Ctrl+O salva, Ctrl+X sai)
+- chmod +x <arq>   : Da permissao de execucao para um script (.sh)
+
+[3] AUTOMACAO E SERVICOS
+- crontab -e       : Edita tarefas agendadas (ex: 0 * * * * = a cada hora)
+- crontab -l       : Lista os agendamentos ativos
+- sudo systemctl status <servico>  : Verifica se um servico esta rodando
+- sudo systemctl restart <servico> : Reinicia um servico (ex: cron, ssh)
+
+[4] REDES E CONECTIVIDADE (Para os proximos estudos)
+- ip a             : Mostra interfaces de rede e endereco IP
+- ping -c 4 <ip>   : Testa comunicacao com outro servidor ou site
+- ss -tulnp        : Lista portas abertas e servicos escutando na rede
+- curl -I <url>    : Verifica status HTTP de um site ou API
+
+[5] GIT E GITHUB (Versionamento)
+- git status       : Mostra arquivos novos ou modificados
+- git add <arq>    : Prepara o arquivo para ser salvo
+- git commit -m "" : Grava a versao com uma mensagem descritiva
+- git push         : Envia as alteracoes para o GitHub
+=========================================================
