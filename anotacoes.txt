@@ -1,5 +1,3 @@
-Primeiro dia de laboratorio Linux via SSH
-cat << 'EOF' > ~/estudos/linux/anotacoes.txt
 =========================================================
 GUIA DE COMANDOS LINUX E INFRAESTRUTURA - ANDERSON
 =========================================================
